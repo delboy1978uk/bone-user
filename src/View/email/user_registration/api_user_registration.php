@@ -1,4 +1,7 @@
-<?php $this->layout('email.user::/layout', ['title' => $this->t('email.user.register.thanks', 'user'), 'siteUrl' => $siteUrl, 'logo' => $logo, 'address' => $address, 'unsubscribe' => null]) ?>
+<?php
+/** @var string $activationLink */
+$this->layout('email.user::/layout', ['title' => $this->t('email.user.register.thanks', 'user'), 'siteUrl' => $siteUrl, 'logo' => $logo, 'address' => $address, 'unsubscribe' => null])
+?>
 <tr>
     <td bgcolor="#ffffff" align="center" style="padding: 20px 15px 70px 15px;" class="section-padding">
         <!--[if (gte mso 9)|(IE)]>
@@ -40,7 +43,7 @@
                                             <table border="0" cellspacing="0" cellpadding="0" class="mobile-button-container">
                                                 <tr>
                                                     <td align="center" style="border-radius: 3px;" bgcolor="#256F9C">
-                                                        <a href="<?= $this->e($activationLink) ;?>" target="_blank" style="font-size: 16px; font-family: Helvetica, Arial, sans-serif; color: #ffffff; text-decoration: none; border-radius: 3px; padding: 15px 25px; border: 1px solid #256F9C; display: inline-block;" class="mobile-button"><?= $this->t('email.user.register.button', 'user') ;?> &rarr;</a></td>
+                                                        <a href="<?= $this->e($siteUrl . $activationLink) ;?>" target="_blank" style="font-size: 16px; font-family: Helvetica, Arial, sans-serif; color: #ffffff; text-decoration: none; border-radius: 3px; padding: 15px 25px; border: 1px solid #256F9C; display: inline-block;" class="mobile-button"><?= $this->t('email.user.register.button', 'user') ;?> &rarr;</a></td>
                                                 </tr>
                                             </table>
                                         </td>
